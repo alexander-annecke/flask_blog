@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Mein erster Blogbeitrag",
+    "author": "Alex",
+    "content": "Willkommen auf meinem Flask-Blog! Dies ist mein erster Beitrag."
+  },
+  {
+    "title": "Flask ist großartig",
+    "author": "Alex",
+    "content": "Flask ist ein leichtgewichtiges Web-Framework für Python. Es macht Spaß, damit zu arbeiten."
+  },
+  {
+    "title": "Jinja2 Templates",
+    "author": "Alex",
+    "content": "Mit Jinja2 kann man HTML-Templates dynamisch befüllen – zum Beispiel mit einer for-Schleife."
+  }
+]
