@@ -6,7 +6,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def index():
-    with open('blog_posts.json', 'r') as f:
+    with open('blog_posts.json', 'r', encoding='utf-8') as f:
         blog_posts = json.load(f)
     return render_template('index.html', posts=blog_posts)
 
